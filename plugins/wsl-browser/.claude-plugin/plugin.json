@@ -1,0 +1,8 @@
+{
+  "name": "wsl-browser",
+  "version": "0.1.0",
+  "description": "Gives Claude Code in WSL2 a visible Chromium window (Playwright MCP + WSLg): you log in, Claude does the clicking.",
+  "author": { "name": "qmw" },
+  "homepage": "https://github.com/qmw/claude-wsl-browser",
+  "license": "MIT"
+}

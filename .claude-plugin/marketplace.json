@@ -1,0 +1,12 @@
+{
+  "name": "claude-wsl-browser",
+  "owner": { "name": "qmw" },
+  "description": "A real, visible browser for Claude Code running inside WSL2.",
+  "plugins": [
+    {
+      "name": "wsl-browser",
+      "source": "./plugins/wsl-browser",
+      "description": "Gives Claude Code in WSL2 a visible Chromium window (Playwright MCP + WSLg): you log in, Claude does the clicking."
+    }
+  ]
+}
